@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="t-JAnje1U_Wy-xk-9PTj2iu_wo54Zpv8bPVHvg2KEj0" />
   <title>ToughLove — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for the ToughLove Android app. All data stays on your device; nothing is collected or transmitted." />
+  <meta name="description" content="Privacy policy for the ToughLove Android app. Your screen time, apps and plan stay on your device; what is shared to measure our ads, and what is not." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -23,48 +23,78 @@
   <main class="wrap policy">
     <a class="back-link" href="index.html">← Back to ulabs</a>
     <h1>ToughLove: Privacy Policy</h1>
-    <p class="eff">Effective date: May 1, 2026</p>
+    <p class="eff">Effective date: December 29, 2026</p>
 
     <p>Welcome to the ToughLove app for Android!</p>
     <p>ToughLove is a screen time reduction app that helps you build healthier phone habits through personalized blocking schedules, motivational audio nudges, and a 6-week goal-based reduction plan.</p>
     <p>As someone who values digital wellbeing, I take your privacy seriously. I know how frustrating it is when apps collect your data without your knowledge.</p>
 
+    <h2>In short</h2>
+    <ul>
+      <li>Your screen time, the apps you use or block, your schedules, limits, goals and answers are <strong>never sent to us or to any third party</strong>.</li>
+      <li>There is no account and no sign-up, and we run no server that receives your data.</li>
+      <li>Starting with version 0.5.32, the app uses Meta's software to measure our ads. It tells Meta about installs, views of our payment screen, checkouts and purchases, along with your device's advertising ID. See <a href="#meta">Third-party sharing</a>.</li>
+    </ul>
+
     <h2>Data collected by the app</h2>
-    <p>I hereby state, to the best of my knowledge and belief, that I have not programmed this app to collect any personally identifiable information. All data created by you (the user) — including your blocked apps list, schedules, screen time goals, motivation preferences, and daily usage tracking — is stored locally on your device only, and can be simply erased by clearing the app's data or uninstalling it. No analytics software is present in the app. No data is transmitted to any server, third party, or external service.</p>
+    <p>The app does not ask for your name, email address, phone number or any other contact details. All data created by you (the user) — including your blocked apps list, schedules, screen time goals, motivation preferences, and daily usage tracking — is stored locally on your device, and can be erased by clearing the app's data or uninstalling it.</p>
+    <p>The only data the app shares is the ad-measurement data described under <a href="#meta">Third-party sharing</a>, and what Google Play needs to process a purchase.</p>
 
     <h2>Explanation of permissions requested in the app</h2>
 
     <h3>Display Over Other Apps</h3>
-    <p>Required to display the blocking overlay on top of blocked apps when you open them during a scheduled time or after your daily quota is exhausted. This overlay presents you with options to close the app or pick a time-limited window. Without this permission, the app cannot intervene when you open a blocked app. Has to be granted by the user manually; can be revoked at any time from Settings.</p>
+    <p>Required to display the blocking overlay on top of blocked apps when you open them during a scheduled time, during a focus session, or after your daily quota is exhausted. Without this permission, the app cannot intervene when you open a blocked app. Has to be granted by the user manually; can be revoked at any time from Settings.</p>
 
     <h3>Usage Access</h3>
-    <p>Required to read your screen time data during onboarding. This is used solely to calculate your current daily average across the apps you select, which becomes the starting point for your 6-week reduction plan. The app reads aggregate usage data for the past 30 days; it does not access any content within those apps. Has to be granted by the user manually; can be revoked at any time from Settings.</p>
+    <p>Required to read your screen time data. During onboarding it is used to calculate your daily average across the apps you select, over the past 30 days, which becomes the starting point for your 6-week reduction plan. After that it is used to confirm which app is open, to keep your daily usage and reports accurate, and to show your recent average in reminders. The app does not access any content within those apps, and this data is not sent anywhere. Has to be granted by the user manually; can be revoked at any time from Settings.</p>
 
     <h3>Accessibility Service</h3>
-    <p>This is the core permission that enables ToughLove to detect which app is currently in the foreground. When you open a blocked app during a scheduled time, the accessibility service triggers the blocking overlay. The service does NOT read screen content, keystrokes, passwords, messages, or any personal data. It only observes which app window is in the foreground. Can be revoked at any time from Settings.</p>
+    <p>This is the core permission that enables ToughLove to detect which app is currently in the foreground. When you open a blocked app at a time it should be blocked, the accessibility service triggers the blocking overlay. The service does NOT read screen content, keystrokes, passwords, messages, or any personal data. It only observes which app window is in the foreground. That information stays on your device and is never sent to Meta or anyone else. Can be revoked at any time from Settings.</p>
 
     <h3>Notifications</h3>
-    <p>Required to send you local notifications when you've used 50% or 90% of your daily screen time quota. These notifications are generated entirely on-device. No notification data is sent externally. Has to be granted by the user manually on Android 13 and above; can be revoked at any time.</p>
-
-    <h3>Foreground Service</h3>
-    <p>Enables the app to run a background service that monitors app usage throughout the day. This is necessary to track your daily screen time against your quota and to trigger blocking when needed. Permission automatically granted by the system; cannot be revoked by the user.</p>
+    <p>Required to send you local notifications, such as when you've used 50% or 90% of your daily screen time quota, a morning screen time reminder, or a reminder about your plan. These notifications are generated entirely on-device. No notification data is sent externally. Has to be granted by the user manually on Android 13 and above; can be revoked at any time.</p>
 
     <h3>Query Installed Apps</h3>
-    <p>Required to list installed apps on your device during onboarding so you can select which apps to block. The app does not transmit this list anywhere.</p>
+    <p>Required to list installed apps on your device so you can select which apps to block. The app does not transmit this list anywhere.</p>
+
+    <h3>Internet and Advertising ID</h3>
+    <p>Internet access is used for Google Play purchases and for the ad measurement described under <a href="#meta">Third-party sharing</a>. The advertising ID is an identifier provided by Android that you can delete or reset; it is used only for that ad measurement. Both are granted automatically by the system.</p>
 
     <h2>Data stored on your device</h2>
     <ul>
-      <li><strong>Blocked apps list</strong> — The apps you selected during onboarding to be blocked.</li>
+      <li><strong>Blocked apps list</strong> — The apps you selected to be blocked.</li>
       <li><strong>Schedules</strong> — Time ranges you configured for active blocking.</li>
-      <li><strong>Daily usage</strong> — Seconds spent on blocked apps each day, used to track quota.</li>
+      <li><strong>Daily usage</strong> — Seconds spent on blocked apps each day, used to track quota. Kept for 7 days.</li>
       <li><strong>Screen time goal</strong> — Your current average and 6-week reduction target.</li>
-      <li><strong>Motivation style</strong> — Your preferred audio nudge style.</li>
-      <li><strong>Preferences</strong> — Onboarding completion status, cooldown timestamps, and other settings.</li>
+      <li><strong>Motivation style</strong> — Your preferred audio nudge style and the goals you picked.</li>
+      <li><strong>Preferences</strong> — Onboarding answers and completion status, purchase status, and other settings.</li>
     </ul>
-    <p>All of the above is stored locally on your device and is never transmitted off your device.</p>
+    <p>We never receive any of the above. If you have Android's own backup turned on, Android may include the app's data in your personal device backup, which is handled by Google under your Google account settings and is not accessible to us.</p>
 
-    <h2>Third-party sharing</h2>
-    <p>This app does not share, sell, or transmit any user data to any third party. There are no analytics SDKs, advertising networks, or tracking tools embedded in the app.</p>
+    <h2 id="meta">Third-party sharing</h2>
+    <p>We do not sell your data, and the app does not show ads. Data is shared with third parties only as described here.</p>
+
+    <h3>Meta (ad measurement)</h3>
+    <p>We advertise ToughLove on Meta's platforms, such as Facebook and Instagram. Starting with version 0.5.32, the app includes Meta's software (the Facebook SDK) so we can tell which ads lead to installs and purchases. It sends Meta:</p>
+    <ul>
+      <li>that the app was installed;</li>
+      <li>that our payment screen was viewed, a checkout was started, or a purchase was completed, with the product, price and currency;</li>
+      <li>your device's advertising ID (unless you have deleted it), an app-specific identifier created by Meta's software, and basic device and app information such as phone model, Android version and app version.</li>
+    </ul>
+    <p>As with any internet connection, Meta's servers can also see your IP address, including when the software contacts Meta as the app starts.</p>
+    <p><strong>We never send Meta</strong> your screen time, the apps you use, block or have installed, your schedules, limits, plans, goals or onboarding answers, or your name, email address or phone number.</p>
+    <p>This data is sent over an encrypted connection and is used for advertising and analytics. Meta handles it under its own <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Privacy Policy</a> and may keep it after you uninstall the app.</p>
+
+    <h3>Google Play (purchases)</h3>
+    <p>Purchases are processed by Google Play. We never see your card or bank details. Google handles payment data under its own <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Advertising ID:</strong> you can delete or reset it in your Android settings, usually under Privacy → Ads or Google → Ads. After you delete it, the app can no longer share it with Meta.</li>
+      <li><strong>Meta:</strong> you can review and control how Meta uses information from other apps in your Meta account settings.</li>
+      <li><strong>Data on your device:</strong> clear the app's data or uninstall the app to erase it.</li>
+      <li><strong>Questions or requests:</strong> depending on where you live, you may have the right to access, delete or object to the use of your data. Email us at <a href="mailto:ulabs.dev@gmail.com">ulabs.dev@gmail.com</a>.</li>
+    </ul>
 
     <h2>Children's privacy</h2>
     <p>ToughLove is intended for users aged 18 and above. The app does not knowingly collect any data from children under 13.</p>
